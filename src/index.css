@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --fc-primary: #386868;
+  --fc-primary-mid: #509090;
+  --fc-sage: #80B0B0;
+  --fc-sky: #98B8D8;
+  --fc-bg: #F4F5F0;
+  --fc-text: #1F3B3B;
+}
+
+html, body, button, input, select, textarea, .fc-app-root {
+  font-family: 'Mulish', sans-serif;
+}
+
+body {
+  font-size: 16px;
+  font-weight: 400;
+  color: #1F3B3B;
+  background-color: #F4F5F0;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.fc-tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom scrollbars for clean hospital dashboard feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F4F5F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #80B0B0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #509090;
+}

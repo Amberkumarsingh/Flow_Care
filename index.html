@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23386868'><path d='M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z'/></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlowCare - Hospital OPD Patient Flow & Real-Time Queue Intelligence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#F4F5F0] text-[#1F3B3B] font-sans antialiased min-h-screen m-0 p-0">
+    <div id="root">
+      <!-- Fallback shown only if opened directly as a static file without running Vite server -->
+      <noscript>
+        <div style="font-family:'Mulish',sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;background-color:#F4F5F0;padding:24px;">
+          <div style="background:#fff;border:1px solid #DCE3E0;border-radius:16px;padding:32px;max-width:500px;text-align:center;box-shadow:0 10px 25px rgba(0,0,0,0.06);">
+            <h2 style="color:#1F3B3B;margin-top:0;">JavaScript is Required</h2>
+            <p style="color:#5C6F6F;">Please enable JavaScript in your browser to view FlowCare.</p>
+          </div>
+        </div>
+      </noscript>
+      <div id="file-protocol-warning" style="display:none;font-family:'Mulish',sans-serif;align-items:center;justify-content:center;min-height:100vh;background-color:#F4F5F0;padding:24px;">
+        <div style="background:#fff;border:1px solid #DCE3E0;border-radius:16px;padding:32px;max-width:540px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,0.08);">
+          <div style="width:56px;height:56px;border-radius:14px;background:#386868;color:#fff;display:inline-flex;align-items:center;justify-content:center;margin-bottom:16px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h2 style="color:#1F3B3B;font-size:24px;font-weight:800;margin:0 0 8px 0;">FlowCare Live Server Notice</h2>
+          <p style="color:#5C6F6F;font-size:15px;line-height:1.6;margin:0 0 20px 0;">
+            You opened <strong>index.html</strong> directly via File Explorer (<code>file://</code> protocol). Modern React + Vite applications run via a local web server to execute interactive components and real-time streaming.
+          </p>
+          <div style="background:#F4F5F0;border-radius:12px;padding:16px;text-align:left;font-size:14px;color:#1F3B3B;margin-bottom:20px;line-height:1.6;">
+            <strong>To launch FlowCare in 1 click:</strong><br/>
+            1. Go to <code>D:\flow care</code> in File Explorer.<br/>
+            2. Double-click <strong>start.bat</strong> (or run <code>npm run dev</code> in terminal).<br/>
+            3. Open <strong><a href="http://localhost:5173" style="color:#386868;font-weight:bold;">http://localhost:5173</a></strong> in your browser.
+          </div>
+          <a href="http://localhost:5173" style="display:inline-block;background:#386868;color:#fff;font-weight:bold;font-size:15px;padding:12px 24px;border-radius:10px;text-decoration:none;">Open http://localhost:5173</a>
+        </div>
+      </div>
+      <script>
+        if (window.location.protocol === 'file:') {
+          var warningEl = document.getElementById('file-protocol-warning');
+          if (warningEl) warningEl.style.display = 'flex';
+        }
+      </script>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
